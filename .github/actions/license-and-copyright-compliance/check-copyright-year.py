@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
+# SPDX-License-Identifier: Apache-2.0
+
 import os
 import re
 import subprocess

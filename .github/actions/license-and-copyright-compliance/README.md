@@ -1,3 +1,8 @@
+<!--
+SPDX-FileCopyrightText: 2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
+SPDX-License-Identifier: Apache-2.0
+-->
+
 # License and Copyright Compliance
 
 This composite action runs REUSE lint and optionally checks whether the LICENSE file matches the license file used by REUSE and whether changed files have current copyright years. It operates on the checked-out repository.
@@ -9,7 +14,7 @@ jobs:
   compliance:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
       - uses: FraunhoferISST/.github/.github/actions/license-and-copyright-compliance@main

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
+# SPDX-License-Identifier: Apache-2.0
+
 name: License and Copyright Compliance
 description: Run REUSE lint and optionally check license text consistency and changed-file copyright years
 
@@ -46,7 +49,7 @@ runs:
         fi
 
     - name: Check REUSE compliance
-      uses: fsfe/reuse-action@v6
+      uses: fsfe/reuse-action@676e2d560c9a403aa252096d99fcab3e1132b0f5 # v6
 
     - name: Check copyright years
       if: inputs.check-copyright-years == 'true'
